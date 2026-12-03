@@ -4,11 +4,11 @@
 
 # Pokecode
 
-Pokecode is an Android phone workspace for vibecoding with AI agents such as Codex. Organize notes and projects, prepare structured prompts, and build and iterate through Chat and an embedded terminal, with your development environment running locally on your phone.
+Pokecode is an Android phone workspace for vibecoding with Codex and Antigravity. Organize notes and projects, prepare structured prompts, and build and iterate through Chat and an embedded terminal. Use the local environment on your phone or connect supported cloud environments for remote work.
 
 ## Download
 
-Visit [Pokecode Releases](https://github.com/topoftree/PokeCodePublic/releases) for official APKs, release notes, SHA-256 checksums, and accompanying third-party materials.
+Download the signed **Pokecode 0.1.8.2.28** APK for Android 13 or later on ARM64. The release notes include its SHA-256 checksum. [Download APK](https://raw.githubusercontent.com/topoftree/PokeCodePublic/v0.1.8.2.28/releases/v0.1.8.2.28/PokeCode-v0.1.8.2.28.apk) · [Release notes](https://github.com/topoftree/PokeCodePublic/releases/tag/v0.1.8.2.28)
 
 The [Releases page](https://github.com/topoftree/PokeCodePublic/releases) lists published APKs. Review the known limitations and outstanding licensing issues before use. GitHub's automatically generated source-code archives contain only this distribution repository's files, not the private application source or its complete third-party corresponding source.
 
@@ -16,7 +16,7 @@ The [Releases page](https://github.com/topoftree/PokeCodePublic/releases) lists 
 
 Keep written material in Notes, organize it into Blocks and Subblocks, and group work into Projects. Use Launcher and Time Capsule to manage submissions and revisit their saved history. Chat and Terminal bring command-line workflows into the same workspace.
 
-This is Pokecode's public distribution and documentation repository. APK downloads belong in GitHub Releases; application source and development configuration are maintained privately.
+This is Pokecode's public distribution and documentation repository. GitHub Releases provides the signed APK downloads; application source and development configuration are maintained privately.
 
 ## Prompt management
 
@@ -36,6 +36,7 @@ Send a Block individually, or link several Blocks into a versioned group. Blocks
 - Export Notes as Word documents (`.docx`), UTF-8 text, or PDF.
 - Chat sessions with clickable web/file links, final-deliverable attachments, a pen/eraser sketch editor, streamed responses, task activity, reordered queued messages, per-conversation Full auto, and persistent Codex follow-up dialogs whose accepted answers appear in Chat. **Skip** dismisses pending follow-up questions and lets queued messages continue. Archive conversations and manage installed Codex Skills and Plugins, including plugin browsing.
 - Independent Chat conversations and sessions, Project branch workspaces, explicit GitHub Sync and local Merge. Cloud uses the official Codex CLI and a connected repository environment.
+- The Chat drawer's **Monitor** shows recent task progress. Open **Task monitor** to filter tasks by project, harness, or status and inspect activity, changes, and results.
 - Chat Voice Mode with live subtitles, voice choices and cached greeting previews, audio-output selection, reconnection and background notification controls. One call can coordinate multiple Local Sessions; recent microphone recordings stay in app-private history.
 - An embedded terminal with light and dark palettes, resumable initialization, and Codex/GitHub sign-in. Two animated desk/space-cabin scenes show the live session; swipe four fingers left or right to switch scenes, or tap the laptop screen to expand Terminal.
 - Terminal settings for runtime and Ubuntu release updates, shared Android SDK setup, JDK/Gradle Wrapper maintenance, dependency repair, optional-plugin update warnings, and global Bun package updates that preserve Project dependencies. **Version** checks for available stable updates beside installed-tool versions. Update can upgrade existing projects' Gradle Wrappers after a successful build of a temporary copy. Optional weekly updates start when the app is open, without background auto-start; an update already running can finish after leaving the app.
@@ -82,50 +83,60 @@ Choose among nine voices in **Settings → Voice Mode** or the in-call settings.
 
 ## Screenshots
 
-Screenshots of Pokecode 0.1.8.1.58 supplied by the author. Tap an image to view it at full size.
+Tap a screenshot to open it at full size.
+
+### Chat
 
 <table>
   <tr>
-    <td align="center"><strong>1. Chat</strong><br><a href="screenshots/01-chat-start.png"><img src="screenshots/01-chat-start.png" width="260" alt="Pokecode Chat start screen with the outlined composer and bottom navigation"></a></td>
-    <td align="center"><strong>2. Notes</strong><br><a href="screenshots/02-notes.png"><img src="screenshots/02-notes.png" width="260" alt="Pokecode Notes list with Sort, full-width separators and the outlined New note button"></a></td>
+    <td align="center"><strong>Chat</strong><br><a href="screenshots/01-chat-start.png"><img src="screenshots/01-chat-start.png" width="260" alt="Chat home with the composer and bottom navigation"></a></td>
+    <td align="center"><strong>Model and permission</strong><br><a href="screenshots/19-model-settings.png"><img src="screenshots/19-model-settings.png" width="260" alt="Codex model picker with reasoning, speed, and permission controls"></a></td>
   </tr>
   <tr>
-    <td align="center"><strong>3. Blocks</strong><br><a href="screenshots/03-note-blocks.png"><img src="screenshots/03-note-blocks.png" width="260" alt="Pokecode Note editor showing collapsed outlined Blocks and their destination labels"></a></td>
-    <td align="center"><strong>4. Attachments and Subblocks</strong><br><a href="screenshots/04-attachment-links.png"><img src="screenshots/04-attachment-links.png" width="260" alt="Pokecode Note editor with three colored attachment outlines connected to individual Subblocks"></a></td>
+    <td align="center"><strong>Chat actions</strong><br><a href="screenshots/09-chat-actions.png"><img src="screenshots/09-chat-actions.png" width="260" alt="Composer actions for media, files, drawing, usage, skills, plugins, and commands"></a></td>
+    <td align="center"><strong>Message actions</strong><br><a href="screenshots/21-message-actions.png"><img src="screenshots/21-message-actions.png" width="260" alt="Antigravity message with reactions, copy, share, and delete"></a></td>
   </tr>
   <tr>
-    <td align="center"><strong>5. Projects</strong><br><a href="screenshots/05-projects.png"><img src="screenshots/05-projects.png" width="260" alt="Pokecode Projects drawer with note search, project counts and the outlined New project button"></a></td>
-    <td align="center"><strong>6. Conversations</strong><br><a href="screenshots/06-conversations.png"><img src="screenshots/06-conversations.png" width="260" alt="Pokecode Conversations drawer with search, project branches, session states and New chat"></a></td>
+    <td align="center"><strong>Continue in Cloud</strong><br><a href="screenshots/22-continue-in-cloud.png"><img src="screenshots/22-continue-in-cloud.png" width="260" alt="Conversation menu with Pin, Choose Project, and Continue in Cloud"></a></td>
+    <td align="center"><strong>Codex usage</strong><br><a href="screenshots/23-codex-usage.png"><img src="screenshots/23-codex-usage.png" width="260" alt="Weekly and five-hour limits, remaining credits, and the context window in Chat"></a></td>
+  </tr>
+</table>
+
+### Notes and history
+
+<table>
+  <tr>
+    <td align="center"><strong>Notes</strong><br><a href="screenshots/02-notes.png"><img src="screenshots/02-notes.png" width="260" alt="Project notes shown as cards with sorting and New note"></a></td>
+    <td align="center"><strong>Launcher</strong><br><a href="screenshots/20-launcher.png"><img src="screenshots/20-launcher.png" width="260" alt="A prepared, versioned prompt group in the Launcher"></a></td>
   </tr>
   <tr>
-    <td align="center"><strong>7. Time Capsule history</strong><br><a href="screenshots/07-time-capsule-history.png"><img src="screenshots/07-time-capsule-history.png" width="260" alt="Pokecode Time Capsule with outlined submission snapshots and the Export action"></a></td>
-    <td align="center"><strong>8. Time Capsule calendar</strong><br><a href="screenshots/08-time-capsule-calendar.png"><img src="screenshots/08-time-capsule-calendar.png" width="260" alt="Pokecode Time Capsule calendar with a selected date and its saved submissions"></a></td>
+    <td align="center"><strong>Time Capsule</strong><br><a href="screenshots/07-time-capsule-history.png"><img src="screenshots/07-time-capsule-history.png" width="260" alt="Submission history and the date ruler in Time Capsule"></a></td>
+  </tr>
+</table>
+
+### Conversations and accounts
+
+<table>
+  <tr>
+    <td align="center"><strong>Conversations</strong><br><a href="screenshots/06-conversations.png"><img src="screenshots/06-conversations.png" width="260" alt="Conversation drawer with search, projects, and the collapsed Monitor"></a></td>
+    <td align="center"><strong>Monitor</strong><br><a href="screenshots/25-conversations-monitor.png"><img src="screenshots/25-conversations-monitor.png" width="260" alt="Conversation drawer with Monitor expanded and recent task results"></a></td>
   </tr>
   <tr>
-    <td align="center"><strong>9. Chat actions</strong><br><a href="screenshots/09-chat-actions.png"><img src="screenshots/09-chat-actions.png" width="260" alt="Pokecode Chat actions for media, files, drawing, usage, Skills and Plugins, with permission choices"></a></td>
-    <td align="center"><strong>10. Voice Mode</strong><br><a href="screenshots/10-voice-mode.png"><img src="screenshots/10-voice-mode.png" width="260" alt="Pokecode Voice Mode connecting to a call with the green orb and hang-up control"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>11. Live Chat / Terminal switcher</strong><br><a href="screenshots/11-live-page-switcher.png"><img src="screenshots/11-live-page-switcher.png" width="260" alt="Pokecode Chat with proportional live Chat and Terminal preview cards"></a></td>
-    <td align="center"><strong>12. Codex Terminal</strong><br><a href="screenshots/12-terminal.png"><img src="screenshots/12-terminal.png" width="260" alt="Pokecode embedded Terminal running Codex with extra keys and the live page switcher open"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>13. Terminal space cabin</strong><br><a href="screenshots/13-terminal-space.png"><img src="screenshots/13-terminal-space.png" width="260" alt="Pokecode space-cabin scene with the live terminal on the mascot laptop and page preview cards"></a></td>
-    <td align="center"><strong>14. Voice settings</strong><br><a href="screenshots/14-voice-settings.png"><img src="screenshots/14-voice-settings.png" width="260" alt="Pokecode Voice Mode settings showing the Sol voice, language choice and recording history"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>15. Settings</strong><br><a href="screenshots/15-settings.png"><img src="screenshots/15-settings.png" width="260" alt="Pokecode Settings with appearance, language, account, Terminal, usage, backup and license controls"></a></td>
-    <td align="center"><strong>16. Terminal file access</strong><br><a href="screenshots/16-terminal-file-access.png"><img src="screenshots/16-terminal-file-access.png" width="260" alt="Pokecode Terminal settings with App sandbox only selected and the available phone file access modes"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>17. Accounts</strong><br><a href="screenshots/17-accounts.png"><img src="screenshots/17-accounts.png" width="260" alt="Pokecode account settings with separate Codex and GitHub sign-out and account-switch controls"></a></td>
-    <td align="center"><strong>18. Trash</strong><br><a href="screenshots/18-trash.png"><img src="screenshots/18-trash.png" width="260" alt="Pokecode Trash with Notes and Blocks tabs and recovery and deletion controls"></a></td>
+    <td align="center"><strong>Task monitor</strong><br><a href="screenshots/24-task-monitor.png"><img src="screenshots/24-task-monitor.png" width="260" alt="Task counts, filters, and links to activity, changes, and results"></a></td>
+    <td align="center"><strong>Accounts</strong><br><a href="screenshots/17-accounts.png"><img src="screenshots/17-accounts.png" width="260" alt="Codex, Antigravity, and GitHub account settings with email addresses redacted"></a></td>
   </tr>
 </table>
 
 ## Current version
 
-The current stable version is **Pokecode 0.1.8.1.58** (Android version code **462**). Download the signed APK and checksum from its [GitHub Release](https://github.com/topoftree/PokeCodePublic/releases/tag/v0.1.8.1.58). The [Releases page](https://github.com/topoftree/PokeCodePublic/releases) is the authoritative record of available downloads.
+The current stable version is **Pokecode 0.1.8.2.28** (Android version code **504**). It uses the existing `com.pokecode` release signing identity. [GitHub Release](https://github.com/topoftree/PokeCodePublic/releases/tag/v0.1.8.2.28)
+
+- Antigravity Chat defaults to **Auto** when the CLI offers it and the conversation has no saved permission. The model menus suppress the press ripple on speed and permission options.
+- Gemini Live can start from a new Antigravity conversation as soon as the CLI is ready. **Settings → Terminal → Version** shows the installed Antigravity CLI version, and **Update** can upgrade it to the latest verified stable release.
+- **Monitor** in the Chat drawer shows recent tasks and links to the full Task monitor when expanded. Task cards show recorded model and reasoning settings and identify cloud runs.
+- Completed inline HTML previews keep their rendered result in Chat. Tap the preview to open it fullscreen, tap again to toggle controls, and use Back to return to Chat.
+
+### Earlier releases
 
 Since public 0.1.8.1.51, Preview focuses on live web targets and review before final generation, with manual native Android builds as described above. Notes and Archive gain saved sort orders, full-width separators and right-edge hold scrolling; Time Capsule adds a hold-to-scroll date ruler. Subblock expansion and collapse retain motion during quick reversals and avoid repeated text layout.
 
@@ -167,7 +178,7 @@ The application ID remains `com.pokecode`. Users of v0.1.6.4 can install this si
 
 ## Installation instructions
 
-1. Open its release page and download `Pokecode-vX.Y.Z.apk` and `SHA256SUMS.txt`.
+1. Open the release page and download its signed APK.
 2. Verify the APK checksum as described below.
 3. Open the APK using Android's file manager or your browser's download list.
 4. If Android requests it, allow that browser or file manager to install unknown apps, then return to the installer.
@@ -224,13 +235,13 @@ Export important Notes before updating. Avoid uninstalling to work around a sign
 
 ## Security and APK verification
 
-The release provides a `SHA256SUMS.txt` entry for the exact APK. In Termux or another shell with `sha256sum`, place the two downloaded files in the same directory and run:
+In Termux or another shell with `sha256sum`, run the command from the download directory and compare the result with the SHA-256 in the release notes.
 
 ```sh
-sha256sum -c SHA256SUMS.txt
+sha256sum PokeCode-v0.1.8.2.28.apk
 ```
 
-The result should say `OK` for the APK. A matching checksum confirms that the file matches the published bytes. It does not independently establish the publisher's identity; obtain both files from the official release page. Android also verifies the APK's signature during installation.
+A matching checksum confirms that the file matches the published bytes. Use the APK and checksum from the official release. Android also verifies the APK's signature during installation.
 
 Managed Codex sessions run through Pokecode's Android/PRoot compatibility path. Commands can access app-private files and available network resources; this does not provide Linux workspace-only or read-only confinement. A native Binder guard and authenticated file-access policy protect the managed phone-file bridge. Restricted modes require Android's all-files grant to be off; All phone files grants broader shared-storage access to the app UID. Codex approval choices do not change Android permissions. Native Preview executes trusted project code with the app's permissions and is outside Terminal's file boundary; review its consent prompt.
 
